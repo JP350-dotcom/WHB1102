@@ -1,0 +1,8 @@
+{
+  "name": "White House Blog",
+  "description": "A fully functional blog mimicking the governmental aesthetic, light blues, official seals, and serif and cursive typography of Whitehouse.gov.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
